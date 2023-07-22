@@ -30,3 +30,7 @@ Si unit for density is kg/m^3
 SI unit for mass is kg
 
 Si unit for unit embodied and total embodied energy is MJ/kg usually
+
+# Embodied Energy :
+
+
