@@ -32,14 +32,11 @@ SI unit for mass is kg
 Si unit for unit embodied and total embodied energy is MJ/kg usually
 
 # Embodied Energy :
-| PARTS|MATERIAL|X(m)|Y(m)|Z(m)| VOLUME(m^3)|WEIGHT(kg)|QUANTITY|NET VOLUME(m^3)|NET WEIGHT(kg)|UNIT EMBODIED ENERGY(MJ)|EMBODIED ENERGY(MJ)|
-|------|--------|----|----|----|------------|----------|--------|---------------|--------------|------------------------|-------------------|
-|BACK CASING|Foam sheet|0.46 |0.35 | 0.008| 0.001288| 0.079856| 1 | 0.001288| 0.079856        | 85     |                  6.78776           |
-| FRONT DOOR|Foam sheet|0.46 |0.35 |0.002 | 0.000322| 0.01984 | 1 | 0.00032 | 0.00032         | 85     |                  0.0272            |
-|SIDE CASING|Foam sheet| 0.45| 0.3 | 0.008| 0.00108 | 0.06696 | 2 | 0.00216 | 0.13392         | 85     |                  11.3832           |
-|BASE AND TOP|Foam sheet| 0.3| 0.35| 0.008| 0.00084 | 0.05208 | 2 | 0.00168 | 0.10416         | 85     |                  8.8536            |
-| L_clamp    |         | 0.025|0.025|0.003|0.000001875|0.04906| 14| 0.00000875| 0.5425        | 153    |                  83.0025           |
-|HELICAL COIL|        |25.6  |      | 0.003|        |          | 4|  0.2893   |    17.9304    |        |                                    |
-|NUTS AND BOLTS|      |    |    |      |            |         | 64|      0.32 |       0.32    |153     |           48.96                    |
 
+![Screenshot (504)](https://github.com/I-Division-22-23-EVEN/Repo-02/assets/130768399/36ddfdeb-3028-4655-bd93-21c22ed1ebfb)
+Here total Embodied Energy is calculated to be 231.98038 MJ.
 
+# Embodied Energy (Alternative materials) :
+
+![Screenshot (504)](https://github.com/I-Division-22-23-EVEN/Repo-02/assets/130768399/e857ebdd-8ba4-41a2-a6d3-3126c8a83073)
+Here total Embodied Energy is calculated to be 122.684 MJ.
