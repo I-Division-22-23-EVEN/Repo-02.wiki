@@ -1,7 +1,7 @@
 
 # Team 02
 
-Member information
+## Member information
 
 |  Sl No. | Name | Roll No. |Email ID|
 |---------|------|----------|---|
